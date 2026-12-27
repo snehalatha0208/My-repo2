@@ -1,0 +1,7 @@
+Jenkins:
+CI/CD:Cont Integration and Cont deployment(cont build + cont test
+
+PIPELINE:
+CODE-->BUILD-->TEST-->DEPLOY  - to create this pipeline we use Jenkins
+We need plugin to use Jenkins, it is a s/w
+Gmail: flmtechteam.devops@gmail.com
